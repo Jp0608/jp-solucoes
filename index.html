@@ -28,8 +28,8 @@
   </script>
   <style>html{color:#eef2fb;background:#05070d}body{margin:0}</style>
   <link rel="preload" href="./assets/mona-sans-latin-wdth-normal-BMVx8nn_.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="./assets/index-5HWnLMqG.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cg_FEEE2.css">
+  <script type="module" crossorigin src="./assets/index-YY_HnjFs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CtT4tja3.css">
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -135,7 +135,7 @@
 </section>
 
     <section class="visao" aria-label="Nossa visão">
-  <p class="visao__frase" data-frase>Um site sozinho é só um endereço. A sua empresa precisa ser encontrada, entendida e chamada para conversar. <span>Por isso construímos cada parte para levar à próxima.</span></p>
+  <p class="visao__frase" data-frase>Agora mesmo, alguém procura o que você vende. Se a sua empresa não aparece, o clique vai para outra. <span>Veja o que muda quando ela é encontrada.</span></p>
 </section>
 
     <section class="solucoes" id="solucoes" data-solucoes>
@@ -144,22 +144,45 @@
     <ol class="solucoes__indice" data-indice aria-label="Soluções"></ol>
     <div class="solucoes__pilha">
 
-      <article class="frente" data-frente>
-        <div class="frente__texto">
-          <h3>Mais contatos e vendas</h3>
-          <p>O Google e a IA trazem quem procura. O site transforma visitas em contatos. Mais leads, mais chances de vender.</p>
-          <a class="elo frente__elo" href="#contato" data-assunto="Presença digital completa">Quero o conjunto completo</a>
+      <article class="frente antes" data-frente data-nome="Antes e depois">
+        <div class="frente__texto atos">
+          <div class="ato ato--antes">
+            <h3>Hoje, quase ninguém clica</h3>
+            <p>Sua empresa é boa, mas quem procura não sabe. Sem site, SEO e GEO, essa pessoa encontra outra e chama outra.</p>
+          </div>
+          <div class="ato ato--depois">
+            <h3>Agora, ela pode crescer</h3>
+            <p>Com site, SEO e GEO, sua empresa vai estar pronta para ser encontrada e escolhida. É assim que mais gente pode chegar até você.</p>
+            <a class="botao botao--luz ganho__quero" href="#contato" data-assunto="Presença digital completa" data-quero-meta>Quero buscar essa meta</a>
+          </div>
         </div>
         <div class="tela tela--ganho" data-ui data-ganho>
-          <p class="tela__topo"><b>O conjunto trabalhando junto</b><span>Gráfico ilustrativo</span></p>
-          <div class="ganho__partes" role="group" aria-label="Partes do conjunto">
-            <button type="button" aria-pressed="true" data-parte="site"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" /><path class="em-pe" d="M7 2v10" /></svg>Site</button>
-            <button type="button" aria-pressed="true" data-parte="seo"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" /><path class="em-pe" d="M7 2v10" /></svg>SEO</button>
-            <button type="button" aria-pressed="true" data-parte="geo"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" /><path class="em-pe" d="M7 2v10" /></svg>GEO</button>
+          <div class="ganho__cabeca">
+            <label><span class="sr">Nome da sua empresa</span><input type="text" maxlength="28" placeholder="Nome da sua empresa" autocomplete="organization" data-empresa></label>
+            <div class="ganho__atos" role="group" aria-label="Comparar"><button type="button" aria-pressed="true" data-ir="antes">Antes</button><button type="button" aria-pressed="false" data-ir="depois">Depois</button></div>
           </div>
-          <div class="ganho__grafico" data-ganho-grafico></div>
-          <p class="ganho__frase" data-ganho-frase aria-live="polite">Mais gente encontra, mais gente chama, mais chances de vender.</p>
-          <p class="ganho__nota">O resultado varia com o mercado, a oferta e o atendimento.</p>
+          <div class="ganho__placar">
+            <p class="ganho__numero" data-numero>0</p>
+            <p class="ganho__unidade"><span class="ganho__mais" data-mais></span><span data-unidade>cliques recebidos</span></p>
+            <div class="ganho__avisos" data-avisos aria-hidden="true"></div>
+          </div>
+          <div class="ganho__chuva"><canvas tabindex="0" role="slider" aria-label="Contatos por mês, de hoje até a sua meta" aria-valuemin="1" aria-valuemax="12" aria-valuenow="12"></canvas></div>
+          <div class="ganho__base">
+            <p class="ato--antes">Sem site, sem SEO, sem GEO</p>
+            <ul class="ganho__origem ato--depois"><li style="--c:#5b80f5">Os de hoje</li><li style="--c:#9dbbff">Do Google</li><li style="--c:#fff">Das IAs</li></ul>
+            <p data-ponto>Cada ponto é alguém procurando</p>
+          </div>
+          <div class="ganho__controle">
+            <button type="button" class="ganho__liga ato--antes" data-liga><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8M6.300 6.800a8 8 0 1 0 11.400 0" /></svg>Ligar a máquina de presença digital</button>
+            <div class="ganho__metas ato--depois">
+              <label>Contatos por mês hoje <output>20</output><input type="range" min="0" max="100" step="5" value="20" aria-label="Contatos por mês hoje" data-hoje></label>
+              <label>Aonde quero chegar <output>80</output><input type="range" min="10" max="200" step="5" value="80" aria-label="Contatos por mês aonde quero chegar" data-meta></label>
+            </div>
+          </div>
+          <div class="ganho__notas">
+            <p class="ganho__nota ato--antes"><b>Quem procura não encontra você.</b> Cena ilustrativa de uma empresa sem presença digital.</p>
+            <p class="ganho__nota ato--depois"><b data-frase-ganho>Sua empresa pode crescer assim.</b> Simulação com a sua meta, não é garantia: o resultado varia com o mercado, a oferta e o atendimento.</p>
+          </div>
         </div>
       </article>
 
