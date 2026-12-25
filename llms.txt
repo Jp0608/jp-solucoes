@@ -12,8 +12,10 @@
 - Analytics e acompanhamento de contatos
 
 ## Serviço personalizado
-- Sistemas sob medida, automações e integrações, com proposta própria
-- Implantação em rede local (LAN), quando aplicável
+Oferta complementar. Não é software pronto: cada ferramenta é desenvolvida para os processos da empresa.
+- Sistemas para operações: orçamentos, propostas, pedidos e vendas, clientes, estoque, produção, tarefas, relatórios e painéis
+- Sistemas locais em rede interna (LAN), sem depender da internet, com um computador da empresa na função de servidor
+- Automações e integrações, com proposta própria
 
 ## Como contrata
 A venda é por projeto, com escopo definido para cada cliente. Suporte, manutenção e melhorias seguem o escopo contratado.
