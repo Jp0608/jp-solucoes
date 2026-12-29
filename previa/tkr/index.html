@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>TKR Energia Solar · Fernandópolis, SP</title>
+<meta name="description" content="TKR Energia Solar, na Av. Amadeu Bizelli, 1494, Centro de Fernandópolis. Peça o seu orçamento pelo WhatsApp (17) 99715-2178.">
+<meta name="theme-color" content="#1B3F73">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <canvas id="ceu" aria-hidden="true"></canvas>
+  <header class="topo c">
+    <a class="marca" href="#inicio">TKR<span>Energia Solar</span></a>
+    <a class="fone" href="https://wa.me/5517997152178" target="_blank" rel="noopener">(17) 99715-2178</a>
+  </header>
+  <div class="hero-texto c">
+    <h1>O sol de Fernandópolis passa no seu telhado todo dia.</h1>
+    <p>A TKR coloca ele pra trabalhar.</p>
+    <a class="btn" href="#pedido">Pedir orçamento</a>
+  </div>
+  <div class="hora"><div class="c">
+    <label for="sol"><strong id="relogio">10h</strong> <span id="frase">Arraste o sol</span></label>
+    <input id="sol" type="range" min="5.5" max="19" step="0.05" value="10" aria-describedby="frase">
+  </div></div>
+</section>
+
+<section class="caminho c" id="caminho">
+  <h2>Do telhado até a tomada</h2>
+  <ol>
+    <li><h3>O painel recebe a luz</h3><p>As placas ficam no telhado e transformam a luz do sol em energia elétrica.</p></li>
+    <li><h3>O inversor prepara</h3><p>Ele deixa essa energia no mesmo padrão da rede, pronta pra usar em casa ou na empresa.</p></li>
+    <li><h3>Você usa</h3><p>Geladeira, ar-condicionado, chuveiro: durante o dia, a casa consome o que o telhado está gerando.</p></li>
+    <li><h3>O que sobra vira crédito</h3><p>No sistema ligado à rede, a energia que você não usa na hora vai pra distribuidora e volta como crédito na conta, conforme as regras dela.</p></li>
+  </ol>
+</section>
+
+<section class="pedido" id="pedido">
+  <div class="c">
+    <h2>Comece pela sua conta de luz</h2>
+    <p class="linha">Três toques e o pedido chega pronto no WhatsApp da TKR.</p>
+    <form id="form">
+      <fieldset><legend>Onde vai ser?</legend><div class="op">
+        <label><input type="radio" name="onde" value="pra minha casa" checked><span>Casa</span></label>
+        <label><input type="radio" name="onde" value="pro meu comércio"><span>Comércio</span></label>
+        <label><input type="radio" name="onde" value="pro meu sítio"><span>Sítio</span></label></div></fieldset>
+      <fieldset><legend>Quanto vem a conta, mais ou menos?</legend><div class="op">
+        <label><input type="radio" name="conta" value="até R$ 300"><span>Até R$ 300</span></label>
+        <label><input type="radio" name="conta" value="de R$ 300 a R$ 600" checked><span>R$ 300 a 600</span></label>
+        <label><input type="radio" name="conta" value="mais de R$ 600"><span>Mais de R$ 600</span></label></div></fieldset>
+      <fieldset><legend>Como é o telhado?</legend><div class="op">
+        <label><input type="radio" name="telhado" value="de telha de barro" checked><span>Barro</span></label>
+        <label><input type="radio" name="telhado" value="metálico"><span>Metálico</span></label>
+        <label><input type="radio" name="telhado" value="de laje"><span>Laje</span></label>
+        <label><input type="radio" name="telhado" value="que ainda não sei dizer o tipo"><span>Não sei</span></label></div></fieldset>
+      <output id="msg" for="form"></output>
+      <a class="btn" id="enviar" href="https://wa.me/5517997152178" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+    </form>
+  </div>
+</section>
+
+<section class="duvidas c" id="duvidas">
+  <h2>O que todo mundo pergunta</h2>
+  <details><summary>Funciona em dia nublado?</summary><p>Funciona, mas gera menos. O projeto leva em conta a média de sol do ano, e não um dia só.</p></details>
+  <details><summary>E de noite?</summary><p>De noite o painel não gera. No sistema ligado à rede, a casa usa a energia da distribuidora, e os créditos do dia entram na conta.</p></details>
+  <details><summary>Se faltar energia na rua, a minha casa fica acesa?</summary><p>No sistema comum, ligado à rede, não: ele desliga por segurança. Pra ter energia na falta de luz, o projeto precisa de bateria. Pergunte pra TKR.</p></details>
+  <details><summary>O que eu preciso ter em mãos?</summary><p>Uma foto da conta de luz e, se der, uma foto do telhado. Com isso a conversa já começa bem.</p></details>
+</section>
+</main>
+
+<footer class="fim" id="contato">
+  <canvas id="noite" aria-hidden="true"></canvas>
+  <div class="c">
+    <h2>A conversa é aqui no Centro.</h2>
+    <address>Av. Amadeu Bizelli, 1494 · Centro<br>Fernandópolis, SP</address>
+    <p class="acoes"><a class="btn" href="https://wa.me/5517997152178" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <a class="lk" href="https://www.google.com/maps/search/?api=1&query=TKR+Energia+Solar+Fernand%C3%B3polis" target="_blank" rel="noopener">Ver no mapa</a></p>
+    <p class="nota">Nota 5,0 no Google. Prévia feita pela JP Soluções para a TKR avaliar.</p>
+  </div>
+</footer>
+<script src="sol.js" defer></script>
+</body>
+</html>
