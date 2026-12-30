@@ -6,6 +6,7 @@
 @media (max-width:760px){.mo-adesivo--1{top:33%}}
 @media (hover:none){.papel{display:none}.sabores__palco:before{content:"";position:absolute;inset:0;background:url(../img/papel-leve.webp) 50%/640px}.momentos,.hero__rosa,.pedir{background-image:url(../img/papel-leve.webp);background-size:640px}
 .sabores__tinta{width:50vmax;height:50vmax;margin:-25vmax 0 0 -25vmax}.adesivo,.mo-adesivo{will-change:transform,translate}}
+.destaque{position:absolute;z-index:20;pointer-events:none;will-change:transform;visibility:hidden}.destaque img{position:absolute;inset:0;width:100%;height:100%;display:block}
 .sd .tl{view-timeline:--s block}.sd .tl [data-v]{animation:pv linear both;animation-timeline:--s}
 .sd .linha{view-timeline:--l block}.sd .linha__trilho{will-change:translate;animation:tr linear both;animation-timeline:--l}
 .sd .sabores{view-timeline:--d block}.sd .adesivo{animation:a1 linear both;animation-timeline:--d;animation-range:contain 0% contain 100%}.sd .adesivo:nth-child(2n){animation-name:a2}
